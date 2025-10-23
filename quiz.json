@@ -1,0 +1,35 @@
+{
+  "id": "1bcd34ee-257d-4a3f-8bf0-2f0b70acea51",
+  "questions": [
+    {
+      "title": "Who is the GOAT",
+      "choices": [
+        "Messi",
+        "ROnaldo",
+        "Neymar"
+      ],
+      "goodChoice": "Messi",
+      "point": 50
+    },
+    {
+      "title": "Have ronaldo won a world cup",
+      "choices": [
+        "No",
+        "Yes",
+        "Don't know"
+      ],
+      "goodChoice": "No",
+      "point": 1
+    },
+    {
+      "title": "King james or Jordan the GOAT",
+      "choices": [
+        "King James",
+        "Jordan",
+        "Messi"
+      ],
+      "goodChoice": "King James",
+      "point": 1
+    }
+  ]
+}
